@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Management | NI DRIP CENTRAL</title>
+    <link rel="stylesheet" href="../components/design-tokens.css">
+    <link rel="stylesheet" href="../components/components.css">
+</head>
+
+<body>
+    <div class="dashboard-shell">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo"><img src="../assets/logo.png" alt="Logo" class="logo-icon-img">
+                    <div class="logo-text"><span class="brand-name">NI DRIP</span><span class="brand-name"
+                            style="font-size:11px;">CENTRAL</span><span class="brand-sub">ELECTRONICS &
+                            APPLIANCES</span></div>
+                </div>
+            </div>
+            <nav class="nav-stack">
+                <a href="#" class="nav-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                    </svg><span>Dashboard</span></a>
+                <a href="#" class="nav-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17 6h-2V5c0-1.66-1.34-3-3-3S9 3.34 9 5v1H7c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-5-2c.55 0 1 .45 1 1v1h-2V5c0-.55.45-1 1-1z" />
+                    </svg><span>Manage Orders</span></a>
+                <a href="#" class="nav-item active"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5s-3 1.34-3 3 1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z" />
+                    </svg><span>Manage Customers</span></a>
+                <a href="#" class="nav-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20 8l-8 5-8-5V6l8 5 8-5v2zM12 2L4 7v11l8 5 8-5V7l-8-5z" />
+                    </svg><span>Manage Products</span></a>
+                <a href="#" class="nav-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm4 8H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm4 8h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V9h2v2zm4 8h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V9h2v2z" />
+                    </svg><span>Manage Stock</span></a>
+                <a href="#" class="nav-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+                    </svg><span>Manage Reviews</span></a>
+                <a href="#" class="nav-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M22 10V6c0-1.1-.9-2-2-2H4c-1.1 0-1.99.9-1.99 2v4c1.1 0 1.99.9 1.99 2s-.89 2-2 2v4c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2v-4c-1.1 0-2-.9-2-2s.9-2 2-2z" />
+                    </svg><span>Manage Tickets</span></a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="page-header">
+                <div class="title-stack">
+                    <h1>Customer Management</h1>
+                    <p>Manage and track all registered customers</p>
+                </div>
+                <div class="search-bar">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                    </svg>
+                    <input type="text" placeholder="Search by name or email">
+                </div>
+            </div>
+
+            <div class="filter-row">
+                <div class="filter-chip">
+                    <div class="chip-label">Total Users</div>
+                    <div class="chip-value">2</div>
+                </div>
+                <div class="filter-chip active-chip">
+                    <div class="chip-label">Verified Users</div>
+                    <div class="chip-value">0</div>
+                </div>
+                <div class="filter-chip not-verified">
+                    <div class="chip-label">Not Verified Users</div>
+                    <div class="chip-value">2</div>
+                </div>
+            </div>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Customer</th>
+                        <th>Email</th>
+                        <th>Orders</th>
+                        <th>Verification</th>
+                        <th>Join Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Zain-Ul-Abideen</td>
+                        <td>muhammadzainulabideen292@gmail.com</td>
+                        <td>1</td>
+                        <td><span class="badge not-verified">⊘ Not Verified</span></td>
+                        <td>5 Feb 2026</td>
+                        <td><button class="action-btn">⋮</button></td>
+                    </tr>
+                    <tr>
+                        <td>Test User</td>
+                        <td>muhammadshahzaib9556@gmail.com</td>
+                        <td>1</td>
+                        <td><span class="badge not-verified">⊘ Not Verified</span></td>
+                        <td>5 Feb 2026</td>
+                        <td><button class="action-btn">⋮</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NI DRIP CENTRAL — UI Design System</title>
+    <link rel="stylesheet" href="components/design-tokens.css">
+    <style>
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #FF3399 0%, #FF66B3 40%, #7ED957 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.97);
+            border-radius: 24px;
+            padding: 48px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+        }
+
+        .logo-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 8px;
+        }
+
+        .logo-row img {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+        }
+
+        .logo-row h1 {
+            font-family: var(--font-heading);
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            padding-left: 72px;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 18px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 16px;
+            margin-top: 32px;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        .screen-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .screen-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 20px;
+            border: 1px solid #E5E7EB;
+            border-radius: 12px;
+            color: var(--text-primary);
+            font-size: 15px;
+            font-weight: 500;
+            transition: all 0.2s;
+            text-decoration: none;
+        }
+
+        .screen-link:hover {
+            border-color: #FF3399;
+            background: #FFF0F6;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 51, 153, 0.15);
+        }
+
+        .screen-link .num {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #FF3399, #FF66B3);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #E5E7EB;
+            text-align: center;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo-row">
+            <img src="assets/logo.png" alt="NI DRIP Logo">
+            <h1>NI DRIP CENTRAL</h1>
+        </div>
+        <p class="subtitle">UI Design System — All Screens & Components</p>
+
+        <h2>Authentication</h2>
+        <div class="screen-grid">
+            <a href="screens/01-login.html" class="screen-link">
+                <span class="num">01</span> Login
+            </a>
+            <a href="screens/01b-login-error.html" class="screen-link">
+                <span class="num">02</span> Login — Error State
+            </a>
+        </div>
+
+        <h2>Dashboard</h2>
+        <div class="screen-grid">
+            <a href="screens/02-dashboard.html" class="screen-link">
+                <span class="num">03</span> Admin Dashboard
+            </a>
+        </div>
+
+        <h2>Order Management</h2>
+        <div class="screen-grid">
+            <a href="screens/03-orders.html" class="screen-link">
+                <span class="num">04</span> Orders List
+            </a>
+            <a href="screens/05-order-detail.html" class="screen-link">
+                <span class="num">05</span> Order Detail
+            </a>
+        </div>
+
+        <h2>Customer Management</h2>
+        <div class="screen-grid">
+            <a href="screens/06-customers.html" class="screen-link">
+                <span class="num">06</span> Customer Management
+            </a>
+        </div>
+
+        <h2>Product Management</h2>
+        <div class="screen-grid">
+            <a href="screens/07-products.html" class="screen-link">
+                <span class="num">07</span> Products List
+            </a>
+            <a href="screens/07b-product-detail.html" class="screen-link">
+                <span class="num">08</span> Product Detail
+            </a>
+            <a href="screens/08-add-product.html" class="screen-link">
+                <span class="num">09</span> Add Product
+            </a>
+            <a href="screens/09-update-product.html" class="screen-link">
+                <span class="num">10</span> Update Product
+            </a>
+        </div>
+
+        <h2>Inventory & Support</h2>
+        <div class="screen-grid">
+            <a href="screens/10-inventory.html" class="screen-link">
+                <span class="num">11</span> Inventory
+            </a>
+            <a href="screens/11-reviews.html" class="screen-link">
+                <span class="num">12</span> Customer Reviews
+            </a>
+            <a href="screens/12-tickets.html" class="screen-link">
+                <span class="num">13</span> Support Tickets
+            </a>
+        </div>
+
+        <div class="footer">
+            NI DRIP CENTRAL — Electronics & Appliances · Design System v1.0
+        </div>
+    </div>
+</body>
+
+</html>

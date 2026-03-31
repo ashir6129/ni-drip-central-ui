@@ -1,0 +1,212 @@
+/* ── Login Page Styles ── */
+.login-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+.login-panel {
+    width: 420px;
+    min-width: 420px;
+    background: linear-gradient(180deg, #FF3399 0%, #7ED957 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 32px;
+}
+
+.login-card {
+    width: 100%;
+}
+
+.login-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.logo-img-login {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.login-logo-text .brand {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    display: block;
+    line-height: 1;
+}
+
+.login-logo-text .sub {
+    font-family: var(--font-heading);
+    font-size: 14px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+    display: block;
+}
+
+.login-logo-text .tag {
+    font-size: 9px;
+    color: rgba(255, 255, 255, 0.7);
+    letter-spacing: 0.5px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-form .form-group label {
+    color: white;
+    font-size: 13px;
+}
+
+.login-form .form-input {
+    background: rgba(255, 255, 255, 0.95);
+    border-color: transparent;
+}
+
+.login-form .form-input .input-icon {
+    color: var(--brand-pink);
+}
+
+.forgot-link {
+    align-self: flex-end;
+    font-size: 13px;
+    font-weight: 500;
+    color: white;
+    text-decoration: underline;
+    margin-top: 4px;
+}
+
+.btn-signin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, #FF3399, #FF66B3);
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(255, 51, 153, 0.4);
+    transition: transform 0.2s;
+}
+
+.btn-signin:hover {
+    transform: translateY(-2px);
+}
+
+.signup-prompt {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+}
+
+.signup-prompt a {
+    color: white;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* ── Visual Panel ── */
+.visual-panel {
+    flex: 1;
+    background: linear-gradient(135deg, rgba(126, 217, 87, 0.1) 0%, #F0F4F8 40%, #F0F4F8 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.orb {
+    position: absolute;
+    border-radius: 50%;
+    animation: float 15s infinite alternate ease-in-out;
+}
+
+.orb-green-lg {
+    width: 60px;
+    height: 60px;
+    background: radial-gradient(circle, #00FF80, #00CC66);
+    top: 12%;
+    left: 35%;
+    box-shadow: 0 0 30px rgba(0, 255, 128, 0.5);
+    animation-delay: 0s;
+}
+
+.orb-pink {
+    width: 35px;
+    height: 35px;
+    background: radial-gradient(circle, #FF69B4, #FF1493);
+    top: 25%;
+    left: 25%;
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+    animation-delay: -3s;
+}
+
+.orb-cyan {
+    width: 50px;
+    height: 50px;
+    background: radial-gradient(circle, #00CED1, #008B8B);
+    top: 10%;
+    right: 35%;
+    box-shadow: 0 0 25px rgba(0, 206, 209, 0.5);
+    animation-delay: -6s;
+}
+
+.orb-red {
+    width: 55px;
+    height: 55px;
+    background: radial-gradient(circle, #FF4444, #CC0000);
+    top: 18%;
+    right: 5%;
+    box-shadow: 0 0 30px rgba(255, 68, 68, 0.5);
+    animation-delay: -2s;
+}
+
+.orb-green-sm {
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle, #7FFF00, #32CD32);
+    bottom: 35%;
+    right: 25%;
+    box-shadow: 0 0 20px rgba(127, 255, 0, 0.5);
+    animation-delay: -8s;
+}
+
+.orb-purple {
+    width: 30px;
+    height: 30px;
+    background: radial-gradient(circle, #9370DB, #663399);
+    bottom: 30%;
+    left: 30%;
+    box-shadow: 0 0 20px rgba(147, 112, 219, 0.5);
+    animation-delay: -5s;
+}
+
+@keyframes float {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    33% {
+        transform: translate(15px, -25px);
+    }
+
+    66% {
+        transform: translate(-10px, 15px);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
+}
